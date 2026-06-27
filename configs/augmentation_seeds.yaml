@@ -1,0 +1,13 @@
+
+
+
+
+
+logistic_map:
+  x0: 0.4
+  r: 3.9
+
+max_perturbation_rate:
+  description: 0.3
+  model: 0.3
+  code: 0.3
